@@ -1,17 +1,17 @@
-Student
-    - id
-    - roll_no
-    - first_name
-    - last_name
-    - gendre
-    - admission_year
-    - course | CSE AI
-    - date_of_birth
-    - email
-    - phone_number
-    - UID
+## Student
+*     - id
+*     - roll_no
+*     - first_name
+*     - last_name
+*     - gendre
+*     - admission_year
+*     - course | CSE AI
+*     - date_of_birth
+*     - email
+*     - phone_number
+*     - UID
 
-Address
+## Address
     - id
     - address_line_first
     - address_line_second
@@ -23,19 +23,19 @@ Address
     - Country
     - PIN
 
-Subjects
-    - CODE
-    - Name
-    - Credits
-    - Syllabus
-    - teacher_id
-    - Books
+## Subjects
+*     - CODE
+*     - Name
+*     - Credits
+*     - Syllabus
+*     - teacher_id
+*     - Books
 
 Teacher
-    - id
-    - first_name
-    - last_name
-    - email
-    - phone_number
-    - qualifucation
-    - code
+*     - id
+*     - first_name
+*     - last_name
+*     - email
+*     - phone_number
+*     - qualifucation
+*     - code
