@@ -12,16 +12,16 @@
 - UID
 
 ## Address
-    - id
-    - address_line_first
-    - address_line_second
-    - PO
-    - city
-    - Tehsil
-    - Distt
-    - State
-    - Country
-    - PIN
+ - id
+ - address_line_first
+ - address_line_second
+ - PO
+ - city
+ - Tehsil
+ - Distt
+ - State
+ - Country
+ - PIN
 
 ## Subjects
 - CODE
