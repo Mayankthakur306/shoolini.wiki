@@ -23,7 +23,7 @@
  - Country
  - PIN
 
-## Subjects
+## Courses
 - CODE
 - Name
 - Credits
@@ -31,7 +31,7 @@
 - teacher_id
 - Books
 
-Teacher
+Faculty
 - id
 - first_name
 - last_name
@@ -39,3 +39,9 @@ Teacher
 - phone_number
 - qualifucation
 - code
+
+
+Result
+- First_term
+- Mid_term
+- Final_term
