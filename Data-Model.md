@@ -3,7 +3,7 @@
 - roll_no
 - first_name
 - last_name
-- gendre
+- gender
 - admission_year
 - course | CSE AI
 - date_of_birth
@@ -37,7 +37,7 @@
 - last_name
 - email
 - phone_number
-- qualifucation
+- qualification
 - code
 
 ## Result
