@@ -31,7 +31,7 @@
 - teacher_id
 - Books
 
-Faculty
+## Faculty
 - id
 - first_name
 - last_name
@@ -40,8 +40,14 @@ Faculty
 - qualifucation
 - code
 
-
-Result
+## Result
 - First_term
 - Mid_term
 - Final_term
+
+## Department
+- Computer Science Engineering
+- Civil Engineering
+- Mechanical Engineering
+- Biotechnology Engineering
+- Electrical Engineering
