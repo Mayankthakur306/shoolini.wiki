@@ -5,7 +5,9 @@
 | roll_no| vahrchar(10) | NOT NULL, UNIQUE |
 | First_name | varchar(100) | NOT NULL |
 | Last_name | varchar(100) | NOT NULL |
-| Gender |
+| Gender | varchar(10) | NOT NULL |
+| Admission year | int(10) | NOT NULL |
+| Da
 
 
 
