@@ -69,5 +69,9 @@
 
 
 ## Program
-- 
+| Attribute | Data Type | Constraints | 
+| ------------- | ------------- | ---------- |
+| id | int(10) | NOT NULL, UNIQUE |
+| Name | varchar(100) | NOT NULL |
+| Specialization | varchar(100) | NOT NULL |
 
