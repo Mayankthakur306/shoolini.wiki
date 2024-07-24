@@ -11,7 +11,6 @@
 - last_name
 - gender
 - admission_year
-- course | CSE AI
 - date_of_birth
 - email
 - phone_number
