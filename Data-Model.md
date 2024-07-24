@@ -2,7 +2,7 @@
 | Attribute | Data Type | Constraints | 
 | ------------- | ------------- | ---------- |
 | id  | int  | PRIMARY KEY|
-| roll_no| vahrchar(10)| Not Null, Unique|
+| roll_no| vahrchar(10)| NOT NULL, UNIQUE|
 
 
 - id
