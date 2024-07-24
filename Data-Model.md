@@ -6,7 +6,7 @@
 
 
 - id
-- roll_no
+- roll_no  int   uni
 - first_name
 - last_name
 - gender
