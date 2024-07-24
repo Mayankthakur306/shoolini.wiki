@@ -1,4 +1,8 @@
 ## Student
+| Attribute | Data Type | Constraints | 
+| ------------- | ------------- |
+| id  | int  | Primary Key|
+| roll_no| string| Not Null, Unique|
 - id
 - roll_no
 - first_name
