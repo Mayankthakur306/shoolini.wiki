@@ -1,6 +1,6 @@
 ## Student
 | Attribute | Data Type | Constraints | 
-| ------------- | ------------- |
+| ------------- | ------------- | ---------- |
 | id  | int  | Primary Key|
 | roll_no| string| Not Null, Unique|
 
