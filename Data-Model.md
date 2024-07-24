@@ -3,6 +3,12 @@
 | ------------- | ------------- |
 | id  | int  | Primary Key|
 | roll_no| string| Not Null, Unique|
+
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+
 - id
 - roll_no
 - first_name
