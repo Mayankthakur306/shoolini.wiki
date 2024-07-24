@@ -2,27 +2,21 @@
 | Attribute | Data Type | Constraints | 
 | ------------- | ------------- | ---------- |
 | id  | int  | PRIMARY KEY|
-| roll_no| vahrchar(10) | NOT NULL, UNIQUE |
-| First_name | varchar(100) | NOT NULL |
-| Last_name | varchar(100) | NOT NULL |
+| roll no| varchar(10) | NOT NULL, UNIQUE |
+| First name | varchar(100) | NOT NULL |
+| Last name | varchar(100) | NOT NULL |
 | Gender | varchar(10) | NOT NULL |
 | Admission year | int(10) | NOT NULL |
-| Da
+| Date of birth | int(10) | NOT NULL|
+| E-mail | varchar(100) | NOT NULL, UNIQUE |
+| Phone number | int(10) | NOT NULL, UNIQUE |
+| UID | int(10) | NOT NULL, UNIQUE |
 
 
-
-- id
-- roll_no 
-- first_name
-- last_name
-- gender
-- admission_year
-- date_of_birth
-- email
-- phone_number
-- UID
 
 ## Address
+| Attribute | Data Type | Constraints | 
+| ------------- | ------------- | ---------- |
  - id
  - address_line_first
  - address_line_second
