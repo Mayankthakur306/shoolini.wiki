@@ -40,25 +40,33 @@
 
 
 ## Faculty
-- id
-- first_name
-- last_name
-- email
-- phone_number
-- qualification
-- code
+| Attribute | Data Type | Constraints | 
+| ------------- | ------------- | ---------- |
+| id | int(10) | NOT NULL, UNIQUE |
+| First name | varchar(100) | NOT NULL |
+| Last name | varchar(100) | NOT NULL |
+| E-mail | varchar(100) | NOT NULL, UNIQUE |
+| Phone number | int(10) | NOT NULL, UNIQUE |
+| Qualification | varchar(500) | NOT NULL |
+| CODE | int(10) | NOT NULL, UNIQUE |
+
 
 ## Result
-- First_term
-- Mid_term
-- Final_term
+| Attribute | Data Type | Constraints | 
+| ------------- | ------------- | ---------- |
+| First Term | int(10) | NOT NULL |
+| Mid Term | int(10) | NOT NULL |
+| Final Term | int(10) | NOT NULL |
+
 
 ## Department
-- Computer Science Engineering
-- Civil Engineering
-- Mechanical Engineering
-- Biotechnology Engineering
-- Electrical Engineering
+| Attribute | Data Type | Constraints | 
+| ------------- | ------------- | ---------- |
+| id | int(10) | NOT NULL, UNIQUE |
+| Name | varchar(100) | NOT NULL |
+
+
+
 
 ## Program
 - 
