@@ -18,11 +18,11 @@
 | ------------- | ------------- | ---------- |
 | id | int | PRIMARY KEY |
 | Address line first | varchar(100) | NOT NULL |
-| Address line second | varchar(100) | NOT NULL |
-| Post Office | varchar(100) | NOT NULL |
+| Address line second | varchar(100) | |
+| Post Office | varchar(100) |  |
 | City | varchar(100) | NOT NULL |
-| Tehsil | varchar(100) | NOT NULL |
-| Distt | varchar(100) | NOT NULL |
+| Tehsil | varchar(100) |  |
+| Distt | varchar(100) |  |
 | State | varchar(100) | NOT NULL |
 | Country | varchar(100) | NOT NULL |
 | PIN CODE | varchar(10) | NOT NULL |
