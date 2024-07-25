@@ -31,22 +31,22 @@
 ## Courses
 | Attribute | Data Type | Constraints | 
 | ------------- | ------------- | ---------- |
-| CODE | varchar(10) | NOT NULL, UNIQUE |
-| Name | varchar(100) | NOT NULL |
-| Credits | int(10) | NOT NULL |
-| Books | varchar(100) | NOT NULL |
+| id | int | PRIMARY KEY |
+| code| varchar(10) | NOT NULL, UNIQUE |
+| name| varchar(100) | NOT NULL |
+| credits| int(2) | NOT NULL |
 
 
 ## Faculty
 | Attribute | Data Type | Constraints | 
 | ------------- | ------------- | ---------- |
-| id | int(10) | NOT NULL, UNIQUE |
-| First name | varchar(100) | NOT NULL |
-| Last name | varchar(100) | NOT NULL |
+| id | int | PRIMARY_KEY |
+| code| varchar(10) | NOT NULL, UNIQUE |
+| first_name | varchar(100) | NOT NULL |
+| last_name | varchar(100) |  |
 | E-mail | varchar(100) | NOT NULL, UNIQUE |
 | Phone number | int(10) | NOT NULL, UNIQUE |
-| Qualification | varchar(500) | NOT NULL |
-| CODE | int(10) | NOT NULL, UNIQUE |
+
 
 
 ## Result
@@ -60,8 +60,9 @@
 ## Department
 | Attribute | Data Type | Constraints | 
 | ------------- | ------------- | ---------- |
-| id | int(10) | NOT NULL, UNIQUE |
+| id | int | PRIMARY_KEY |
 | Name | varchar(100) | NOT NULL |
+| description | varchar(100) | NOT NULL |
 
 
 
