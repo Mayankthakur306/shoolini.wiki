@@ -17,7 +17,6 @@
 | Attribute | Data Type | Constraints | 
 | ------------- | ------------- | ---------- |
 | id | int | PRIMARY KEY |
-| Roll no. | int(10) | NOT NULL, UNIQUE |
 | Address line first | varchar(100) | NOT NULL |
 | Address line second | varchar(100) | NOT NULL |
 | Post Office | varchar(100) | NOT NULL |
