@@ -70,7 +70,9 @@
 ## Program
 | Attribute | Data Type | Constraints | 
 | ------------- | ------------- | ---------- |
-| id | int(10) | NOT NULL, UNIQUE |
-| Name | varchar(100) | NOT NULL |
-| Specialization | varchar(100) | NOT NULL |
+| id | int(10) | PRIMARY_KEY |
+| code | varchar(100) | NOT NULL |
+| name | varchar(100) | NOT NULL |
+
+
 
