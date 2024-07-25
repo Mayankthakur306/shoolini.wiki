@@ -2,15 +2,14 @@
 | Attribute | Data Type | Constraints | 
 | ------------- | ------------- | ---------- |
 | id  | int  | PRIMARY KEY |
-| roll no| varchar(10) | NOT NULL, UNIQUE |
-| First name | varchar(100) | NOT NULL |
-| Last name | varchar(100) | NOT NULL |
-| Gender | varchar(10) | NOT NULL |
-| Admission year | int(10) | NOT NULL |
-| Date of birth | int(10) | NOT NULL|
-| E-mail | varchar(100) | NOT NULL, UNIQUE |
-| Phone number | int(10) | NOT NULL, UNIQUE |
-| UID | int(10) | NOT NULL, UNIQUE |
+| roll_no| varchar(10) | NOT NULL, UNIQUE |
+| first_name | varchar(100) | NOT NULL |
+| last_name | varchar(100) | NOT NULL |
+| gender | varchar(10) | NOT NULL |
+| date_of_birth | int(10) | NOT NULL|
+| email | varchar(100) | NOT NULL, UNIQUE |
+| phone_number | int(10) | NOT NULL, UNIQUE |
+| uid| int(10) | NOT NULL, UNIQUE |
 
 
 
