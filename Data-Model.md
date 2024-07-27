@@ -4,7 +4,7 @@
 | id  | int  | PRIMARY KEY |
 | roll_no| varchar(10) | NOT NULL, UNIQUE |
 | first_name | varchar(100) | NOT NULL |
-| last_name | varchar(100) | NOT NULL |
+| last_name | varchar(100) | |
 | gender | varchar(10) | NOT NULL |
 | date_of_birth | int(10) | NOT NULL|
 | email | varchar(100) | NOT NULL, UNIQUE |
