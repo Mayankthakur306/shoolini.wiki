@@ -17,14 +17,14 @@
 | Attribute | Data Type | Constraints | 
 | ------------- | ------------- | ---------- |
 | id | int | PRIMARY KEY |
-| Address line first | varchar(100) | NOT NULL |
-| Address line second | varchar(100) | |
-| Post Office | varchar(100) |  |
-| City | varchar(100) | NOT NULL |
-| Tehsil | varchar(100) |  |
-| Distt | varchar(100) |  |
-| State | varchar(100) | NOT NULL |
-| Country | varchar(100) | NOT NULL |
+| address_line first | varchar(100) | NOT NULL |
+| address_line second | varchar(100) | |
+| post_Office | varchar(100) |  |
+| city | varchar(100) | NOT NULL |
+| tehsil | varchar(100) |  |
+| distt | varchar(100) |  |
+| state | varchar(100) | NOT NULL |
+| country | varchar(100) | NOT NULL |
 | PIN CODE | varchar(10) | NOT NULL |
 
 
@@ -44,24 +44,24 @@
 | code| varchar(10) | NOT NULL, UNIQUE |
 | first_name | varchar(100) | NOT NULL |
 | last_name | varchar(100) |  |
-| E-mail | varchar(100) | NOT NULL, UNIQUE |
-| Phone number | int(10) | NOT NULL, UNIQUE |
+| e-mail | varchar(100) | NOT NULL, UNIQUE |
+| phone_number | int(10) | NOT NULL, UNIQUE |
 
 
 
 ## Result
 | Attribute | Data Type | Constraints | 
 | ------------- | ------------- | ---------- |
-| First Term | int(10) | NOT NULL |
-| Mid Term | int(10) | NOT NULL |
-| Final Term | int(10) | NOT NULL |
+| first_Term | int(10) | NOT NULL |
+| mid_Term | int(10) | NOT NULL |
+| final_Term | int(10) | NOT NULL |
 
 
 ## Department
 | Attribute | Data Type | Constraints | 
 | ------------- | ------------- | ---------- |
 | id | int | PRIMARY_KEY |
-| Name | varchar(100) | NOT NULL |
+| name | varchar(100) | NOT NULL |
 | description | varchar(100) | NOT NULL |
 
 
